@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Get method</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body
+    class="bg-[#fdf6ec] text-[#6b4f35]"
+    style="font-family: &quot;Lato&quot;, sans-serif"
+  >
+    <div class="mx-auto my-[50px] max-w-[1100px] bg-red">
+      <h1
+        style="font-family: &quot;Cormorant Garamond&quot;, sans-serif"
+        class="text-[#2c1a0e] font-bold text-5xl text-center my-[40px]"
+      >
+        Web Database of Users
+      </h1>
+      <div class="relative w-full max-w-sm mb-[20px]">
+        <i
+          class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-[#a07850] size-[16px]"
+        ></i>
+        <input
+          type="text"
+          placeholder="search..."
+          class="w-full bg-[#fff9f2] border border-[#f0e0cc] rounded-xl pl-9 pr-4 py-2.5 text-sm text-[#2c1a0e] placeholder-[#c4a882] outline-none focus:border-[#c49a6c] transition-colors duration-200"
+          style="font-family: &quot;Lato&quot;, sans-serif"
+          id="inputSearch"
+        />
+      </div>
+      <div class="grid grid-cols-3 gap-10 justify-center" id="usersContainer">
+        <!-- it is a place where usercards from fake-backend will be placed  -->
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
