@@ -123,8 +123,6 @@ const showData = (users) => {
   });
 };
 
-getDataFromApi();
-
 const inputSearch = document.getElementById("inputSearch");
 
 inputSearch.addEventListener("input", (event) => {
